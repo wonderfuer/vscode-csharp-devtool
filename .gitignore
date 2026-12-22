@@ -2,4 +2,4 @@
 *.vsix
 node_modules/
 .vsce-pat
-LOCAL_PUBLISH_NOTES.md
+AGENTS.md
