@@ -3,3 +3,5 @@
 .gitignore
 *.vsix
 images/*.svg
+.vsce-pat
+LOCAL_PUBLISH_NOTES.md
