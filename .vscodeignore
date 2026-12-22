@@ -3,5 +3,4 @@
 .gitignore
 *.vsix
 images/*.svg
-.vsce-pat
 AGENTS.md
