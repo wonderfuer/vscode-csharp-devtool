@@ -24,11 +24,11 @@
 
 ### 右键 `.csproj`：生成 / 重新生成 / 清理 / 还原
 
-![右键 .csproj 菜单效果](images/demo-csproj.png)
+<img src="images/demo-csproj.png" alt="右键 .csproj 菜单效果" height="460" />
 
 ### 右键 `.sln`：一键切换到此解决方案
 
-![右键 .sln 切换解决方案效果](images/demo-sln.png)
+<img src="images/demo-sln.png" alt="右键 .sln 切换解决方案效果" height="460" />
 
 ## 细节体验
 
