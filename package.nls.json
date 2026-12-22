@@ -1,0 +1,8 @@
+{
+  "extension.description": "Explorer right-click Build, Rebuild, Clean, Restore, and Solution Switching for .csproj / .sln / .slnx files.",
+  "command.build": "Build",
+  "command.rebuild": "Rebuild",
+  "command.clean": "Clean",
+  "command.restore": "Restore",
+  "command.switchSolution": "Switch to This Solution"
+}

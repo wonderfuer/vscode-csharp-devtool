@@ -1,1 +1,41 @@
-# vscode-csharp-devtool
+# C#开发工具 (csharp-devtool)
+
+一款轻量、零依赖的 VS Code 扩展，为 `.csproj` / `.sln` / `.slnx` 文件提供资源管理器右键快捷操作，无需安装 C# Dev Kit 即可获得常用的项目构建与多解决方案切换体验。
+
+适用于 **VS Code** 以及各类 VS Code 衍生编辑器（如 **Cursor**、**Windsurf**、**Antigravity IDE**、**Trae** 等）。
+
+## 功能特性
+
+在左侧资源管理器中右键 `.csproj`、`.sln` 或 `.slnx` 文件，可直接使用以下菜单项：
+
+- **`.NET: 生成` (Build)**：执行 `dotnet build`
+- **`.NET: 重新生成` (Rebuild)**：执行 `dotnet clean && dotnet build`
+- **`.NET: 清理` (Clean)**：执行 `dotnet clean`
+- **`.NET: 还原` (Restore)**：执行 `dotnet restore`
+- **`.NET: 切换到此解决方案` (Switch to This Solution)**（仅 `.sln` / `.slnx` 显示）：自动更新工作区 `dotnet.defaultSolution` 并重启扩展宿主，快速切换当前加载的 C# 解决方案
+
+## 效果预览
+
+### 右键 `.csproj`：生成 / 重新生成 / 清理 / 还原
+
+![右键 .csproj 菜单效果](images/demo-csproj.png)
+
+### 右键 `.sln`：一键切换到此解决方案
+
+![右键 .sln 切换解决方案效果](images/demo-sln.png)
+
+### 细节体验
+
+- **复用集成终端**：自动复用名为 `DotNet CLI` 的集成终端，避免反复创建多个终端窗口
+- **中文与空格路径兼容**：自动对文件路径进行安全转义，兼容 macOS / Linux / Windows
+- **缺失 C# 扩展友好提示**：切换解决方案时自动检测是否安装 `ms-dotnettools.csharp`、`muhammad-sammy.csharp`、`dotnetdev-kr-custom.csharp` 或 `blipk.csharp`，未安装时给出明确提示并可一键跳转扩展市场搜索
+- **中英双语菜单**：自动跟随编辑器界面语言显示中文或英文菜单
+
+## 环境要求
+
+- 构建/清理/还原功能需要本机已安装 [.NET SDK](https://dotnet.microsoft.com/download)（命令行可执行 `dotnet`）
+- 切换解决方案功能需要已安装 C# 语言扩展（`ms-dotnettools.csharp`、`muhammad-sammy.csharp`、`dotnetdev-kr-custom.csharp` 或 `blipk.csharp`）
+
+## 许可证
+
+MIT License

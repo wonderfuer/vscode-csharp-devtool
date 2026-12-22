@@ -1,0 +1,8 @@
+{
+  "extension.description": "在资源管理器右键 .csproj / .sln / .slnx 文件执行生成、重新生成、清理、还原及切换解决方案。",
+  "command.build": "生成",
+  "command.rebuild": "重新生成",
+  "command.clean": "清理",
+  "command.restore": "还原",
+  "command.switchSolution": "切换到此解决方案"
+}

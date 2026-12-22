@@ -1,0 +1,101 @@
+{
+  "name": "csharp-devtool",
+  "displayName": "C#开发工具",
+  "description": "%extension.description%",
+  "version": "1.0.1",
+  "publisher": "chenzk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wonderfuer/vscode-csharp-devtool.git"
+  },
+  "homepage": "https://github.com/wonderfuer/vscode-csharp-devtool#readme",
+  "bugs": {
+    "url": "https://github.com/wonderfuer/vscode-csharp-devtool/issues"
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#512BD4",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "csharp",
+    "c#",
+    "dotnet",
+    "csproj",
+    "sln",
+    "slnx",
+    "build",
+    "clean",
+    "rebuild",
+    "restore",
+    "solution"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "csharpDevtool.build",
+        "title": "%command.build%",
+        "category": ".NET"
+      },
+      {
+        "command": "csharpDevtool.rebuild",
+        "title": "%command.rebuild%",
+        "category": ".NET"
+      },
+      {
+        "command": "csharpDevtool.clean",
+        "title": "%command.clean%",
+        "category": ".NET"
+      },
+      {
+        "command": "csharpDevtool.restore",
+        "title": "%command.restore%",
+        "category": ".NET"
+      },
+      {
+        "command": "csharpDevtool.switchSolution",
+        "title": "%command.switchSolution%",
+        "category": ".NET"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "csharpDevtool.build",
+          "when": "resourceExtname == .csproj || resourceExtname == .sln || resourceExtname == .slnx",
+          "group": "2_dotnet_build@1"
+        },
+        {
+          "command": "csharpDevtool.rebuild",
+          "when": "resourceExtname == .csproj || resourceExtname == .sln || resourceExtname == .slnx",
+          "group": "2_dotnet_build@2"
+        },
+        {
+          "command": "csharpDevtool.clean",
+          "when": "resourceExtname == .csproj || resourceExtname == .sln || resourceExtname == .slnx",
+          "group": "2_dotnet_build@3"
+        },
+        {
+          "command": "csharpDevtool.restore",
+          "when": "resourceExtname == .csproj || resourceExtname == .sln || resourceExtname == .slnx",
+          "group": "2_dotnet_build@4"
+        },
+        {
+          "command": "csharpDevtool.switchSolution",
+          "when": "resourceExtname == .sln || resourceExtname == .slnx",
+          "group": "2_dotnet_build@5"
+        }
+      ]
+    }
+  }
+}
