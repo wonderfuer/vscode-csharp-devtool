@@ -2,7 +2,7 @@
   "name": "csharp-devtool",
   "displayName": "C#开发工具",
   "description": "%extension.description%",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "chenzk",
   "license": "MIT",
   "repository": {

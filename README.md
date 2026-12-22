@@ -4,6 +4,12 @@
 
 适用于 **VS Code** 以及各类 VS Code 衍生编辑器（如 **Cursor**、**Windsurf**、**Antigravity IDE**、**Trae** 等）。
 
+## 背景说明
+
+微软官方的 **C# Dev Kit** 属于闭源专有扩展，受许可协议限制，仅允许在官方 Visual Studio Code 等微软产品中使用，无法在 **Cursor**、**Windsurf**、**Antigravity IDE**、**Trae** 等第三方类 VS Code 编辑器中合法启用。
+
+在这些编辑器中，即便安装了基础的 C# 语言扩展，日常开发依然缺少 **右键 `.csproj` / `.sln` 构建与清理** 以及 **多解决方案快捷切换** 等高频能力。**C#开发工具（csharp-devtool）** 正是为解决这一痛点而设计——纯开源、零依赖、完全合规，让你在任意类 VS Code 编辑器中都能顺手完成日常 .NET 开发操作。
+
 ## 功能特性
 
 在左侧资源管理器中右键 `.csproj`、`.sln` 或 `.slnx` 文件，可直接使用以下菜单项：
@@ -24,7 +30,7 @@
 
 ![右键 .sln 切换解决方案效果](images/demo-sln.png)
 
-### 细节体验
+## 细节体验
 
 - **复用集成终端**：自动复用名为 `DotNet CLI` 的集成终端，避免反复创建多个终端窗口
 - **中文与空格路径兼容**：自动对文件路径进行安全转义，兼容 macOS / Linux / Windows
